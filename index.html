@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPUTINGA PRIME - Contorno de Objeções</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+
+        .objection-card {
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+
+        .objection-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .category-initial { border-left-color: #3b82f6; }
+        .category-followup { border-left-color: #10b981; }
+
+        .response-box {
+            background-color: #f9fafb;
+            border-radius: 8px;
+            padding: 12px;
+            margin-top: 10px;
+            font-style: italic;
+            color: #374151;
+            border: 1px dashed #d1d5db;
+        }
+
+        .copy-btn {
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .copy-btn:hover {
+            color: #2563eb;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- Header Section -->
+    <header class="max-w-7xl mx-auto mb-10 text-center">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-2">
+            IPUTINGA <span class="text-blue-600">PRIME</span>
+        </h1>
+        <p class="text-xl text-slate-500 font-medium">Contorno de Objeções</p>
+        <div class="h-1 w-24 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+    </header>
+
+    <main class="max-w-7xl mx-auto">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            
+            <!-- Categoria 1: Agendamento e Interesse -->
+            <section>
+                <div class="flex items-center mb-4 space-x-2">
+                    <div class="bg-blue-600 p-2 rounded-lg">
+                        <i class="fas fa-calendar-check text-white"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-slate-800">Abordagem & Agendamento</h2>
+                </div>
+                
+                <div class="space-y-4">
+                    <!-- Objeção 1 -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm objection-card category-initial">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-slate-700">1. Incerteza sobre o carro</h3>
+                            <span class="text-xs bg-blue-100 text-blue-600 px-2 py-1 rounded">Dúvida</span>
+                        </div>
+                        <p class="text-sm text-slate-500 mt-1 italic">"Não tenho certeza se vou gostar do carro."</p>
+                        <div class="response-box relative group">
+                            “Sem compromisso! Agende pra conhecer, e se não curtir, te mostro outras opções no perfil que você procura.”
+                            <button onclick="copyText(this)" class="absolute right-2 top-2 copy-btn text-slate-400 opacity-0 group-hover:opacity-100">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Objeção 2 -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm objection-card category-initial">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-slate-700">2. Agenda apertada</h3>
+                            <span class="text-xs bg-blue-100 text-blue-600 px-2 py-1 rounded">Tempo</span>
+                        </div>
+                        <p class="text-sm text-slate-500 mt-1 italic">“Minha agenda é apertada.”</p>
+                        <div class="response-box relative group">
+                            “A gente se adapta! Qual horário é melhor pra você? Podemos agendar até fora do expediente se precisar.”
+                            <button onclick="copyText(this)" class="absolute right-2 top-2 copy-btn text-slate-400 opacity-0 group-hover:opacity-100">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Objeção 3 -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm objection-card category-initial">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-slate-700">3. Medo de perder tempo</h3>
+                            <span class="text-xs bg-blue-100 text-blue-600 px-2 py-1 rounded">Agilidade</span>
+                        </div>
+                        <p class="text-sm text-slate-500 mt-1 italic">“Não quero perder tempo.”</p>
+                        <div class="response-box relative group">
+                            “Deixo tudo pronto pra você ver rapidinho. Só chegar, olhar o carro e tirar dúvidas.”
+                            <button onclick="copyText(this)" class="absolute right-2 top-2 copy-btn text-slate-400 opacity-0 group-hover:opacity-100">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Objeção 4 -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm objection-card category-initial">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-slate-700">4. Apenas pesquisando</h3>
+                            <span class="text-xs bg-blue-100 text-blue-600 px-2 py-1 rounded">Estágio</span>
+                        </div>
+                        <p class="text-sm text-slate-500 mt-1 italic">“Ainda estou pesquisando.”</p>
+                        <div class="response-box relative group">
+                            “Ótimo! Ver o carro ao vivo te ajuda a decidir mais rápido. Posso reservar um horário exclusivo pra você.”
+                            <button onclick="copyText(this)" class="absolute right-2 top-2 copy-btn text-slate-400 opacity-0 group-hover:opacity-100">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Objeção 5 -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm objection-card category-initial">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-slate-700">5. Medo de pressão</h3>
+                            <span class="text-xs bg-blue-100 text-blue-600 px-2 py-1 rounded">Conforto</span>
+                        </div>
+                        <p class="text-sm text-slate-500 mt-1 italic">“Tenho medo de pressão pra fechar negócio.”</p>
+                        <div class="response-box relative group">
+                            “Fica tranquilo! Aqui você só agenda pra conhecer, sem pressão nenhuma. Nosso objetivo é te ajudar a escolher com calma.”
+                            <button onclick="copyText(this)" class="absolute right-2 top-2 copy-btn text-slate-400 opacity-0 group-hover:opacity-100">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Categoria 2: Acompanhamento e Resistências -->
+            <section>
+                <div class="flex items-center mb-4 space-x-2">
+                    <div class="bg-emerald-600 p-2 rounded-lg">
+                        <i class="fas fa-comments text-white"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-slate-800">Follow-up & Resistências</h2>
+                </div>
+
+                <div class="grid grid-cols-1 gap-4">
+                    <!-- Objeção 6 -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm objection-card category-followup">
+                        <h3 class="font-bold text-slate-700">1. Falta de tempo imediata</h3>
+                        <p class="text-sm text-slate-500 mt-1 italic">“Estou sem tempo.”</p>
+                        <div class="response-box relative group">
+                            “Sem problema! Qual o melhor dia e horário pra você? A gente se adapta à sua agenda.”
+                            <button onclick="copyText(this)" class="absolute right-2 top-2 copy-btn text-slate-400 opacity-0 group-hover:opacity-100">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Objeção 7 -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm objection-card category-followup">
+                        <h3 class="font-bold text-slate-700">2. Precisa pensar</h3>
+                        <p class="text-sm text-slate-500 mt-1 italic">“Vou pensar e te aviso.”</p>
+                        <div class="response-box relative group">
+                            “Claro! Posso reservar o carro pra você até amanhã sem compromisso. Assim você garante a oportunidade enquanto decide.”
+                            <button onclick="copyText(this)" class="absolute right-2 top-2 copy-btn text-slate-400 opacity-0 group-hover:opacity-100">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Objeção 8 -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm objection-card category-followup">
+                        <h3 class="font-bold text-slate-700">3. Incerteza sobre a visita</h3>
+                        <p class="text-sm text-slate-500 mt-1 italic">“Não sei se vou conseguir ir.”</p>
+                        <div class="response-box relative group">
+                            “Entendo! Se preferir, posso te enviar um vídeo detalhado do carro antes. Que tal agendar só pra dar uma olhada sem compromisso?”
+                            <button onclick="copyText(this)" class="absolute right-2 top-2 copy-btn text-slate-400 opacity-0 group-hover:opacity-100">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Objeção 9 -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm objection-card category-followup">
+                        <h3 class="font-bold text-slate-700">4. Decisão em Família</h3>
+                        <p class="text-sm text-slate-500 mt-1 italic">“Preciso conversar com a família.”</p>
+                        <div class="response-box relative group">
+                            “Ótimo! Pode trazer eles na visita, assim todos conhecem o carro juntos. Qual o melhor dia pra vocês?”
+                            <button onclick="copyText(this)" class="absolute right-2 top-2 copy-btn text-slate-400 opacity-0 group-hover:opacity-100">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Objeção 10 -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm objection-card category-followup">
+                        <h3 class="font-bold text-slate-700">5. Comparação de Mercado</h3>
+                        <p class="text-sm text-slate-500 mt-1 italic">“Estou só pesquisando.”</p>
+                        <div class="response-box relative group">
+                            “Perfeito! Venha conhecer pessoalmente, assim você compara com outros e tira todas as dúvidas sem compromisso.”
+                            <button onclick="copyText(this)" class="absolute right-2 top-2 copy-btn text-slate-400 opacity-0 group-hover:opacity-100">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Objeção 11 -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm objection-card category-followup">
+                        <h3 class="font-bold text-slate-700">6. Não é o modelo exato</h3>
+                        <p class="text-sm text-slate-500 mt-1 italic">“O carro não é exatamente o que quero.”</p>
+                        <div class="response-box relative group">
+                            “Legal! Vem até a loja que te mostro outras opções no perfil que você procura. Posso agendar pra te apresentar tudo?”
+                            <button onclick="copyText(this)" class="absolute right-2 top-2 copy-btn text-slate-400 opacity-0 group-hover:opacity-100">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Success Message Toast -->
+    <div id="toast" class="fixed bottom-5 right-5 bg-slate-800 text-white px-4 py-2 rounded-lg shadow-lg transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        Resposta copiada!
+    </div>
+
+    <script>
+        function copyText(button) {
+            const text = button.parentElement.innerText.trim();
+            const el = document.createElement('textarea');
+            el.value = text;
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+
+            // Toast animation
+            const toast = document.getElementById('toast');
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
